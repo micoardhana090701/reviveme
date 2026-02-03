@@ -1,0 +1,17 @@
+name: ReviveMe
+version: 1.0.0
+main: ro.coderdojo.ReviveMe
+api-version: '1.21'
+
+author: Mico
+description: Simple revive system like PUBG
+
+commands:
+  revive:
+    description: Revive player manually
+    usage: /revive <player>
+    permission: reviveme.admin
+
+permissions:
+  reviveme.admin:
+    default: op

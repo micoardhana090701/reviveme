@@ -1,0 +1,8 @@
+revive:
+  down-time: 30
+  revive-time: 5
+  revive-health: 10
+  crawl-speed: 0.05
+
+knock:
+  name-format: "&c[KNOCKED %time%s] &f%player%"
